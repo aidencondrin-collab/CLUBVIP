@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CLUBVIP - Where membership meets experience.">
+  <title>CLUBVIP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#" aria-label="CLUBVIP home">CLUB<span>VIP</span></a>
+    <a class="nav-button" href="#join">Join the club</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Members-only experiences</p>
+      <h1>Access the<br><em>exceptional.</em></h1>
+      <p class="intro">Exclusive events, premium perks, and a community built around unforgettable moments.</p>
+      <a class="primary-button" href="#join">Become a member <span aria-hidden="true">&rarr;</span></a>
+    </section>
+
+    <section class="features" aria-label="Membership benefits">
+      <article>
+        <span>01</span>
+        <h2>Private events</h2>
+        <p>Curated experiences you will not find anywhere else.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>VIP access</h2>
+        <p>Priority entry and premium treatment wherever you go.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Exclusive community</h2>
+        <p>Connect with people who share your taste and ambition.</p>
+      </article>
+    </section>
+
+    <section class="join" id="join">
+      <h2>Ready for more?</h2>
+      <form id="join-form">
+        <label for="email">Email address</label>
+        <div class="form-row">
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <button type="submit">Join waitlist</button>
+        </div>
+        <p id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">CLUB<span>VIP</span></a>
+    <p>&copy; <span id="year"></span> CLUBVIP</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
